@@ -19,6 +19,18 @@ for the ISO download matching each version.
 - Expanded [VMware.md](VMware.md): added the 1-processor/no-ACPI requirement, pinned the VMware
   Workstation version used, explained why IDE is used over VMware's recommended SCSI, and added a
   Contents section.
+- Corrected [Updates.md](Updates.md): the Q190288 (PRIV) hotfix was wrongly listed as a manual
+  install — it actually uses the standard `hotfix.exe`. The real second exception is Q163852
+  (Pentium CMPXCHG8B), which uses its own `khcopy.exe`. Also replaced the placeholder "RPC fix"
+  descriptions for Q159176/Q162567 with their actual KB titles.
+- Fixed [README.md](README.md) to match: the Installation section no longer claims every hotfix
+  ships its own `hotfix.exe`, and the Known Issues table gained a row for the multi-core/ACPI VM
+  hang, matching the guidance already in VMware.md.
+- Renamed `VMWare.md`/`Images/VMWare/` to `VMware.md`/`Images/VMware/` and corrected the
+  "VMWare" → "VMware" misspelling throughout.
+- Fixed two inaccurate cross-references in [CONTRIBUTING.md](CONTRIBUTING.md): the hotfix entry
+  format it prescribed only matched Updates.md's dash separator, not ServicePacks.md's colon; and
+  it pointed to a non-existent "Compatibility" section in Drivers.md instead of README.md's.
 
 ## [V1.0] - 2025-03-23
 

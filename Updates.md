@@ -18,9 +18,11 @@ is applied with the `hotfix.exe` utility bundled alongside it, except where note
 - Q153296 - Write cache on IDE/ATAPI disks is not flushed on shutdown.
 - Q154174 - Invalid ICMP datagram fragments hang Windows NT and Windows 95.
 - Q157171 - Complex filled shapes near the bottom of a page print incorrectly (PostScript driver).
-- Q159176 - RPC fix bundled with the Q162567 hotfix (see below).
+- Q159176 - Exchange Server store stops responding under high CPU usage; ships in the same
+  hotfix package as Q162567.
 - Q161644 - STOP 0x0000000A in SFMSRV.SYS when copying a file to a Macintosh volume.
-- Q162567 - RPC fix, ships together with Q159176 in the same hotfix package.
+- Q162567 - Telnet to port 135 causes 100 percent CPU usage; ships in the same hotfix package as
+  Q159176.
 - Q163852 - Invalid operand with a locked CMPXCHG8B instruction on certain Pentium CPUs.
 - Q179129 - STOP 0x0000000A or 0x00000019 from a modified Teardrop attack ("Teardrop2"); supersedes
   the ICMP, OOB, and Land hotfixes.
