@@ -74,7 +74,7 @@ These instructions are tested with VMWare Workstation and enable Sound Blaster c
 
 After reboot, audio should be available in the NT 3.51 guest.
 
-## Notes
+### Notes
 
 - These audio steps are known to work in VMWare; VirtualBox support may require a different virtual sound device.
 - If audio does not appear after reboot, verify the `.vmx` file entry and the selected Sound Blaster driver in NT.

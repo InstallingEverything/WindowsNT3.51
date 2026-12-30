@@ -1,6 +1,11 @@
 # Windows NT 3.51 Service Packs
 
-A catalog of Windows NT 3.51 service pack fixes and related Knowledge Base articles grouped by release.
+A catalog of Windows NT 3.51 service pack fixes and related Knowledge Base articles grouped by
+release. Each pack is cumulative and includes all fixes from previous releases, so a clean install
+only needs Service Pack 5 — see the [Recommended Install Order](README.md#recommended-install-order)
+in the README.
+
+> **Note:** KB article IDs use the legacy `Q` prefix (Microsoft's pre-2003 Knowledge Base format).
 
 ## Contents
 
