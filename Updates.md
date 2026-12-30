@@ -31,6 +31,10 @@ is applied with the `hotfix.exe` utility bundled alongside it, except where note
 - Q179129 (Teardrop2) supersedes Q154174 (ICMP) and Q143478 (OOB) — installing it alone covers all
   three fixes.
 - Most hotfixes above are installed by placing the hotfix's files in a temporary folder and running
-  `hotfix /install`, then rebooting. The PostScript fix (Q157171) and the PRIV fix (Q190288) are
-  manual installs instead — follow the README included with each.
+  `hotfix /install`, then rebooting. Two use a different method instead — follow the README
+  included with each:
+  - The PostScript fix (Q157171) has no `hotfix.exe`; it's a manual copy of `PSCRIPT.DLL` into
+    the printer driver directory.
+  - The Pentium CMPXCHG8B fix (Q163852) uses its own `khcopy.exe` utility instead of `hotfix.exe`,
+    since it replaces files in use at boot (the kernel and HAL).
 - Always test in a VM snapshot before installing updates on a live system.

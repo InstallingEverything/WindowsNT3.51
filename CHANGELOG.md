@@ -6,11 +6,19 @@ for the ISO download matching each version.
 ## [Unreleased]
 
 - Added [CHECKSUMS.md](CHECKSUMS.md) with the SHA-256 hash for the release ISO.
-- Added a recommended install order to [README.md](README.md).
+- Added a recommended install order to [README.md](README.md), plus a Known Issues /
+  Troubleshooting section.
 - Added [Updates.md](Updates.md) documenting the post-Service Pack 5 hotfixes included on the ISO.
 - Added [LICENSE](LICENSE) (MIT, for this project's own content) and a disclaimer covering the
   bundled third-party Microsoft files.
 - Added [CONTRIBUTING.md](CONTRIBUTING.md) and this changelog.
+- Documented the Graphics driver (AnaPa Corp VBE Miniport) install steps in
+  [Drivers.md](Drivers.md), which was previously a placeholder.
+- Clarified [ServicePacks.md](ServicePacks.md): noted Service Pack 1 isn't on the release ISO,
+  fixed two KB formatting typos, and added a note on the legacy `Q`-prefix KB format.
+- Expanded [VMWare.md](VMWare.md): added the 1-processor/no-ACPI requirement, pinned the VMware
+  Workstation version used, explained why IDE is used over VMware's recommended SCSI, and added a
+  Contents section.
 
 ## [V1.0] - 2025-03-23
 
