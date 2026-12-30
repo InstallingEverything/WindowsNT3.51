@@ -34,8 +34,10 @@ Getting Windows NT 3.51 to install cleanly on modern VMware Workstation can be t
 ![Choose Windows NT](Images/VMware/4a.png)
 
 5. When selecting the hard disk type, make sure `IDE` is selected. VMware marks `SCSI` as
-   "Recommended" here, but Windows NT 3.51's installer doesn't include SCSI drivers for VMware's
-   virtual SCSI controller — stick with `IDE`, which it supports natively.
+   "Recommended" here, but that's a general default, not NT 3.51-specific — this guide uses `IDE`
+   because it's the configuration confirmed working end-to-end in this guide (including the
+   `IDE 0:0` setting in step 10). If you need SCSI for another reason, be ready to supply a driver
+   during text-mode setup (the `F6` prompt).
 
 ![Select IDE disk](Images/VMware/5a.png)
 

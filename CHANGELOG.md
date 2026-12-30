@@ -31,6 +31,9 @@ for the ISO download matching each version.
 - Fixed two inaccurate cross-references in [CONTRIBUTING.md](CONTRIBUTING.md): the hotfix entry
   format it prescribed only matched Updates.md's dash separator, not ServicePacks.md's colon; and
   it pointed to a non-existent "Compatibility" section in Drivers.md instead of README.md's.
+- Softened a VMware.md claim that NT 3.51's installer lacks SCSI drivers for VMware's virtual
+  SCSI controller — unverifiable without the actual install media, and likely wrong (NT 3.51 does
+  ship an inbox BusLogic driver). Replaced with the verifiable reason IDE is used in this guide.
 
 ## [V1.0] - 2025-03-23
 
