@@ -49,7 +49,8 @@ See the [VMWare Usage Guide](VMWare.md) for a tested, step-by-step VM configurat
 The disc is organized into three top-level folders:
 
 - **`SP`** — Service Packs 2 through 5, one subfolder per version.
-- **`POST_SP5`** — post-SP5 hotfixes, one subfolder per fix, each with its own `hotfix.exe`.
+- **`POST_SP5`** — post-SP5 hotfixes, one subfolder per fix. Most include their own `hotfix.exe`;
+  two don't — see the install method notes in [Updates.md](Updates.md).
 - **`Drivers`** — graphics and audio drivers.
 
 ### Recommended Install Order
@@ -103,6 +104,7 @@ The included drivers have been tested with:
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
+| VM hangs or blue-screens during setup/boot on a modern host | NT 3.51 has no native multi-core/ACPI support | Configure the VM with **1 processor core** before installing — see [VMWare.md](VMWare.md). |
 | `STOP 0x0000007B INACCESSIBLE_BOOT_DEVICE`, or setup can't see the virtual disk | Wrong virtual disk controller selected for the VM | Use an **IDE** virtual disk controller at `IDE 0:0`, as a single-file virtual disk — see [VMWare.md](VMWare.md). NT 3.51's installer does not recognize SATA/NVMe controllers. |
 | Setup hangs, or Service Pack install fails partway through | Virtual disk too large, or not stored as a single file | Use a ~2 GB disk stored as a single file (per [VMWare.md](VMWare.md)); larger disks can cause issues. |
 | Display stuck at 16 colors / low resolution after install | The generic VGA driver is all that's installed by default | Install the AnaPa Corp VBE Miniport driver from [Drivers.md](Drivers.md) and pick a resolution/color depth your VM supports. |
