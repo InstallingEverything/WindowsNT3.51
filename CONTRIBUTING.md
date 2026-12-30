@@ -17,8 +17,10 @@ markdown entry just documents it. To propose one:
 
 1. Confirm it's genuinely for **Windows NT 3.51** (not NT 4.0, 2000, or a later OS) and state
    which service pack level it requires or supersedes.
-2. Add a line in the relevant section using the existing format:
-   `- Qxxxxxx - One-sentence description of what it fixes.`
+2. Add a line in the relevant section matching that file's existing format — note the two files
+   use different separators:
+   - [ServicePacks.md](ServicePacks.md): `- Qxxxxxx: One-sentence description of what it fixes.`
+   - [Updates.md](Updates.md): `- Qxxxxxx - One-sentence description of what it fixes.`
 3. Note in the PR description where the file came from (Microsoft Download Center, Wayback
    Machine/archive.org, WinWorld, etc.) so the maintainer can source it for the next ISO build.
 4. If it's a security fix, say so and link the advisory if one exists — these get prioritized.
@@ -33,8 +35,9 @@ Drivers are documented in [Drivers.md](Drivers.md). To propose one:
    hardware — and the result (installed cleanly, needed a workaround, didn't work).
 3. Confirm the driver is NT 3.51-compatible (not an NT 4.0/2000/XP driver with partial support).
 4. Note the source and version/build number of the driver package.
-5. Add an entry to the relevant section and update the **Compatibility** notes in
-   [Drivers.md](Drivers.md) to reflect what you tested.
+5. Add an entry to the relevant section of [Drivers.md](Drivers.md), including a **Notes**
+   subsection for anything a reader should know before using it, and update the
+   [Compatibility section of README.md](README.md#compatibility) to reflect what you tested.
 
 ## Testing expectations
 
