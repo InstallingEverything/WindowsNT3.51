@@ -16,7 +16,7 @@ for the ISO download matching each version.
   [Drivers.md](Drivers.md), which was previously a placeholder.
 - Clarified [ServicePacks.md](ServicePacks.md): noted Service Pack 1 isn't on the release ISO,
   fixed two KB formatting typos, and added a note on the legacy `Q`-prefix KB format.
-- Expanded [VMWare.md](VMWare.md): added the 1-processor/no-ACPI requirement, pinned the VMware
+- Expanded [VMware.md](VMware.md): added the 1-processor/no-ACPI requirement, pinned the VMware
   Workstation version used, explained why IDE is used over VMware's recommended SCSI, and added a
   Contents section.
 

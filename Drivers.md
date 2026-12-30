@@ -1,6 +1,6 @@
 # Windows NT 3.51 Drivers
 
-This page collects driver guidance for Windows NT 3.51, with a focus on VMWare and other virtual machine environments.
+This page collects driver guidance for Windows NT 3.51, with a focus on VMware and other virtual machine environments.
 
 ## Contents
 
@@ -48,9 +48,9 @@ After reboot, the guest should come up at the resolution and color depth you sel
 
 ## Audio
 
-These instructions are tested with VMWare Workstation and enable Sound Blaster compatibility for Windows NT 3.51.
+These instructions are tested with VMware Workstation and enable Sound Blaster compatibility for Windows NT 3.51.
 
-### VMWare setup
+### VMware setup
 
 1. Shut down the VM.
 2. Open the VM's `.vmx` file in a text editor.
@@ -76,6 +76,6 @@ After reboot, audio should be available in the NT 3.51 guest.
 
 ### Notes
 
-- These audio steps are known to work in VMWare; VirtualBox support may require a different virtual sound device.
+- These audio steps are known to work in VMware; VirtualBox support may require a different virtual sound device.
 - If audio does not appear after reboot, verify the `.vmx` file entry and the selected Sound Blaster driver in NT.
 

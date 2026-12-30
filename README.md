@@ -42,7 +42,7 @@ Windows NT 3.51, primarily targeting virtual machine environments.
 3. The disc has no autostart menu — open it in File Manager/Explorer and run the pieces you need
    directly from its folders (`SP`, `POST_SP5`, `Drivers`).
 
-See the [VMWare Usage Guide](VMWare.md) for a tested, step-by-step VM configuration.
+See the [VMware Usage Guide](VMware.md) for a tested, step-by-step VM configuration.
 
 ## Installation
 
@@ -69,7 +69,7 @@ Reboot after each major step (service pack, hotfix batch, driver install) before
 
 | Section | Description |
 |---|---|
-| [VMWare Usage Guide](VMWare.md) | Tested VM setup for installing NT 3.51 |
+| [VMware Usage Guide](VMware.md) | Tested VM setup for installing NT 3.51 |
 | [Service Packs](ServicePacks.md) | Official Microsoft service packs (SP2–SP5) |
 | [Updates](Updates.md) | Post-SP5 hotfixes |
 | [Drivers](Drivers.md) | Graphics and audio drivers |
@@ -104,9 +104,9 @@ The included drivers have been tested with:
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| VM hangs or blue-screens during setup/boot on a modern host | NT 3.51 has no native multi-core/ACPI support | Configure the VM with **1 processor core** before installing — see [VMWare.md](VMWare.md). |
-| `STOP 0x0000007B INACCESSIBLE_BOOT_DEVICE`, or setup can't see the virtual disk | Wrong virtual disk controller selected for the VM | Use an **IDE** virtual disk controller at `IDE 0:0`, as a single-file virtual disk — see [VMWare.md](VMWare.md). NT 3.51's installer does not recognize SATA/NVMe controllers. |
-| Setup hangs, or Service Pack install fails partway through | Virtual disk too large, or not stored as a single file | Use a ~2 GB disk stored as a single file (per [VMWare.md](VMWare.md)); larger disks can cause issues. |
+| VM hangs or blue-screens during setup/boot on a modern host | NT 3.51 has no native multi-core/ACPI support | Configure the VM with **1 processor core** before installing — see [VMware.md](VMware.md). |
+| `STOP 0x0000007B INACCESSIBLE_BOOT_DEVICE`, or setup can't see the virtual disk | Wrong virtual disk controller selected for the VM | Use an **IDE** virtual disk controller at `IDE 0:0`, as a single-file virtual disk — see [VMware.md](VMware.md). NT 3.51's installer does not recognize SATA/NVMe controllers. |
+| Setup hangs, or Service Pack install fails partway through | Virtual disk too large, or not stored as a single file | Use a ~2 GB disk stored as a single file (per [VMware.md](VMware.md)); larger disks can cause issues. |
 | Display stuck at 16 colors / low resolution after install | The generic VGA driver is all that's installed by default | Install the AnaPa Corp VBE Miniport driver from [Drivers.md](Drivers.md) and pick a resolution/color depth your VM supports. |
 | No sound detected | Default NT 3.51 install has no sound driver, and VMware's virtual sound device isn't enabled by default | Follow the VMware `.vmx` edit and in-guest Sound Blaster driver install steps in [Drivers.md](Drivers.md). |
 | Hotfix install fails or reports a version mismatch | Hotfix installed out of order, or without the matching Service Pack level first | Follow the [Recommended Install Order](#recommended-install-order) — Service Pack 5 first, then post-SP5 hotfixes. |
