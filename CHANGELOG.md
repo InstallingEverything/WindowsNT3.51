@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project are documented here. See the [Releases](../../releases) page
+for the ISO download matching each version.
+
+## [Unreleased]
+
+- Added [CHECKSUMS.md](CHECKSUMS.md) with the SHA-256 hash for the release ISO.
+- Added a recommended install order to [README.md](README.md).
+- Added [Updates.md](Updates.md) documenting the post-Service Pack 5 hotfixes included on the ISO.
+- Added [LICENSE](LICENSE) (MIT, for this project's own content) and a disclaimer covering the
+  bundled third-party Microsoft files.
+- Added [CONTRIBUTING.md](CONTRIBUTING.md) and this changelog.
+
+## [V1.0] - 2025-03-23
+
+Initial release.
+
+### Included
+- **Service Packs:** 2, 3, 4, 5 — see [ServicePacks.md](ServicePacks.md).
+- **Post-SP5 hotfixes:** Q154174, Q153296, Q143478, Q108261, Q163852, Q190288, Q157171, Q159176,
+  Q162567, Q143474, Q161644, Q142641, Q179129, Q150815 — see [Updates.md](Updates.md).
+- **Drivers:** VMware SVGA graphics driver (also works under VirtualBox) and Sound Blaster audio
+  setup instructions — see [Drivers.md](Drivers.md).
+
+[Unreleased]: ../../compare/V1.0...HEAD
+[V1.0]: ../../releases/tag/V1.0
