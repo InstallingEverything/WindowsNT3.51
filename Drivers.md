@@ -9,7 +9,42 @@ This page collects driver guidance for Windows NT 3.51, with a focus on VMWare a
 
 ## Graphics
 
-Driver support for graphics adapters is still being collected. If you have working configurations for VMWare or VirtualBox, add them here.
+The disc includes the **AnaPa Corp VBE Miniport** driver (`vbemp.sys` + `framebuf.dll`), a generic
+driver built on the VESA BIOS Extensions (VBE) interface. It works wherever the VM exposes a
+VBE-compatible video BIOS, which covers VMware Workstation's and VirtualBox's default virtual
+video adapters — no VMware-specific SVGA driver is needed.
+
+### Driver files
+
+Located on the disc at `Drivers\Graphics\NT35X`:
+
+- `OEMSETUP.INF` — the setup script Control Panel reads to install the driver.
+- `vbemp.sys` — the miniport driver.
+- `framebuf.dll` — the display DLL it depends on.
+
+The driver supports 8/15/16/24/32-bit color at 640x480, 800x600, 1024x768, and 1280x1024.
+
+### Installation
+
+1. Open **Control Panel** in the guest, then **Display**.
+2. On the **Settings** tab, click **Change Display Type**, then **Change...** next to Adapter Type.
+3. Click **Other...** (Have Disk) and browse to `Drivers\Graphics\NT35X` on the mounted disc.
+4. Select the **AnaPa Corp VBE Miniport** entry matching the resolution and color depth you want
+   (e.g. `AnaPa Corp VBE Miniport 1024x768x16`). Match this to a mode your VM's display actually
+   supports — an unsupported mode can leave the guest with a blank or garbled screen on reboot.
+5. When prompted for the source path, confirm the same `Drivers\Graphics\NT35X` folder so Setup
+   can copy `vbemp.sys` and `framebuf.dll`.
+6. Click **OK**/**Close** and restart the VM when prompted.
+
+After reboot, the guest should come up at the resolution and color depth you selected.
+
+### Notes
+
+- If you need a different resolution or color depth later, repeat the steps above and pick a
+  different option — there's no separate control panel applet for it, it's part of the driver's
+  install options.
+- If the screen stays blank after reboot, revert to the VGA driver (same **Change Display Type**
+  dialog) and try a lower resolution or color depth.
 
 ## Audio
 

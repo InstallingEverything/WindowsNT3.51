@@ -20,8 +20,9 @@ Initial release.
 - **Service Packs:** 2, 3, 4, 5 — see [ServicePacks.md](ServicePacks.md).
 - **Post-SP5 hotfixes:** Q154174, Q153296, Q143478, Q108261, Q163852, Q190288, Q157171, Q159176,
   Q162567, Q143474, Q161644, Q142641, Q179129, Q150815 — see [Updates.md](Updates.md).
-- **Drivers:** VMware SVGA graphics driver (also works under VirtualBox) and Sound Blaster audio
-  setup instructions — see [Drivers.md](Drivers.md).
+- **Drivers:** AnaPa Corp VBE Miniport graphics driver (works under VMware and VirtualBox via
+  their VESA BIOS Extensions support) and Sound Blaster audio setup instructions — see
+  [Drivers.md](Drivers.md).
 
 [Unreleased]: ../../compare/V1.0...HEAD
 [V1.0]: ../../releases/tag/V1.0

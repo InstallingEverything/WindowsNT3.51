@@ -95,8 +95,9 @@ Compare the result against the value listed for that release in [CHECKSUMS.md](C
 
 The included drivers have been tested with:
 
-- VMware Workstation (graphics driver, plus Sound Blaster audio setup)
-- VirtualBox (graphics driver is expected to work; audio setup is VMware-specific and untested)
+- VMware Workstation (VBE graphics driver, plus Sound Blaster audio setup)
+- VirtualBox (VBE graphics driver is expected to work via its VESA BIOS support; audio setup is
+  VMware-specific and untested)
 
 ## Known Issues / Troubleshooting
 
@@ -104,7 +105,7 @@ The included drivers have been tested with:
 |---|---|---|
 | `STOP 0x0000007B INACCESSIBLE_BOOT_DEVICE`, or setup can't see the virtual disk | Wrong virtual disk controller selected for the VM | Use an **IDE** virtual disk controller at `IDE 0:0`, as a single-file virtual disk — see [VMWare.md](VMWare.md). NT 3.51's installer does not recognize SATA/NVMe controllers. |
 | Setup hangs, or Service Pack install fails partway through | Virtual disk too large, or not stored as a single file | Use a ~2 GB disk stored as a single file (per [VMWare.md](VMWare.md)); larger disks can cause issues. |
-| Display stuck at 16 colors / low resolution after install | The generic VGA driver is all that's installed by default, and graphics driver coverage here is still being expanded | Check [Drivers.md](Drivers.md) for the current state of graphics driver support. |
+| Display stuck at 16 colors / low resolution after install | The generic VGA driver is all that's installed by default | Install the AnaPa Corp VBE Miniport driver from [Drivers.md](Drivers.md) and pick a resolution/color depth your VM supports. |
 | No sound detected | Default NT 3.51 install has no sound driver, and VMware's virtual sound device isn't enabled by default | Follow the VMware `.vmx` edit and in-guest Sound Blaster driver install steps in [Drivers.md](Drivers.md). |
 | Hotfix install fails or reports a version mismatch | Hotfix installed out of order, or without the matching Service Pack level first | Follow the [Recommended Install Order](#recommended-install-order) — Service Pack 5 first, then post-SP5 hotfixes. |
 | Downloaded ISO won't mount or looks corrupted | Incomplete or corrupted download | Verify the file against [CHECKSUMS.md](CHECKSUMS.md) and re-download if it doesn't match. |
