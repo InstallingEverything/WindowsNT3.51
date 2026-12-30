@@ -2,9 +2,16 @@
 
 Getting Windows NT 3.51 to install cleanly on modern VMWare Workstation can be tricky. This guide covers the setup options we tested successfully.
 
+## Contents
+
+- [Requirements](#requirements)
+- [Step-by-step setup](#step-by-step-setup)
+- [Notes](#notes)
+
 ## Requirements
 
-- VMWare Workstation
+- VMware Workstation Pro 17 (the version these screenshots were taken with; other 17.x releases
+  should match, older versions may have a different wizard layout)
 - Windows NT 3.51 installation ISO
 - A new virtual machine configured for older Windows guests
 
@@ -26,7 +33,9 @@ Getting Windows NT 3.51 to install cleanly on modern VMWare Workstation can be t
 
 ![Choose Windows NT](Images/VMWare/4a.png)
 
-5. When selecting the hard disk type, make sure `IDE` is selected.
+5. When selecting the hard disk type, make sure `IDE` is selected. VMware marks `SCSI` as
+   "Recommended" here, but Windows NT 3.51's installer doesn't include SCSI drivers for VMware's
+   virtual SCSI controller — stick with `IDE`, which it supports natively.
 
 ![Select IDE disk](Images/VMWare/5a.png)
 
@@ -51,8 +60,14 @@ Getting Windows NT 3.51 to install cleanly on modern VMWare Workstation can be t
 
 ![Confirm IDE 0:0](Images/VMWare/10a.png)
 
+11. While still in the virtual machine settings, select `Processors` and confirm the number of
+    processor cores is set to `1`. Windows NT 3.51 has no support for multi-core or ACPI
+    multiprocessor systems — leaving this higher than 1 can cause the installer or a later boot
+    to stop with a STOP error instead of starting cleanly.
+
 ## Notes
 
 - A single-file virtual disk is more compatible with older Windows NT builds.
 - Use `IDE 0:0` for the primary disk to avoid installer and post-install update problems.
+- Keep the virtual machine at 1 processor core — NT 3.51 predates multi-core/ACPI support.
 - After these settings are confirmed, the machine should boot into the Windows NT 3.51 installer successfully.
