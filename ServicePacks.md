@@ -12,12 +12,15 @@ A catalog of Windows NT 3.51 service pack fixes and related Knowledge Base artic
 
 ## Service Pack 1
 
+> **Not on the release ISO.** SP1 is superseded by SP2 and later, and the files are not included
+> on this project's release ISO (which ships SP2 through SP5). Listed here for reference only.
+
 - Q128453: Windows NT 3.51 Hangs (Memory Access Violation) Running Exchange
 - Q128454: Windows NT 3.51 Hangs with Office 95 (Word) Help File Wizard
 - Q130093: Err Msg: Incorrect Response from the Network
 - Q130292: Windows NT Win16 Subsystem Crashes Printing from Quicken 4.0
 - Q130677: TCP/IP Generates Frames with Loopback Address as Source Address
-- Q131343:  "Invalid Page Fault" Running Office 95 Help Wizard
+- Q131343: "Invalid Page Fault" Running Office 95 Help Wizard
 - Q131427: Windows NT 3.51 TCP/IP System Network Interface Hang
 - Q131683: Help File Opens Very Slowly with Office 95 Applications
 - Q131779: Help Fails for VB Modules in Excel
@@ -151,7 +154,7 @@ Service Pack 4
 - Q140639: Daylight Savings Time Not Advancing
 - Q140675: Windows NT Doesn't Show All Files on OS/2 Server
 - Q140685: MAC Clients Get Access Denied on Newly Created Folders
-- 140783: Access Violation on RAS Client Dialing Into Windows 95
+- Q140783: Access Violation on RAS Client Dialing Into Windows 95
 - Q140784: Call to NetUserGetLocalGroups results in NERR_UserNotFound
 - Q140818: STOP Message: After "DIR ..\" is Issued from a Samba Client
 - Q140973: Inaccessible Floppy Disk Drive on Toshiba Portege 610CT
